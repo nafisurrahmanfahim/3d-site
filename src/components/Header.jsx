@@ -46,7 +46,7 @@ const Header = () => {
             <button className="hidden md:block bg-[#a7a7a7] text-black py-3 px-8 rounded-full border-none font-medium transition-all duration-500 hover:bg-white cursor-pointer z-50">SIGNIN</button>
 
             {/* Mobile menu btn */}
-            <button onClick={toggoleMobileMenu} className="md:hidden text-3xl p-2 zz-50">
+            <button onClick={toggoleMobileMenu} className="md:hidden text-3xl p-2 z-50">
                 <IoMdMenu />
             </button>
 
